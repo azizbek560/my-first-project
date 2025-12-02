@@ -1,0 +1,81 @@
+{% extends "main/base.html" %}
+
+{% block title %}Aloqa{% endblock %}
+
+{% block content %}
+  <h2>Aloqa</h2>
+  <p>Biz bilan bog'lanish uchun quyidagi ma'lumotlardan foydalanishingiz mumkin:</p>
+
+  <ul>
+    <li>📞 Telefon: +998 95 263 51 58</li>
+    <li>✉️ Email: azizbekaliyev058@gmail.com</li>
+    <li>📍 Manzil: Qashqadaryo viloyati, Qarshi tumani, Yangi Hilol ko'chasi, 19-uy</li>
+  </ul>
+
+  <p>Ijtimoiy tarmoqlarim:</p>
+
+  <style>
+    .social { list-style:none; padding:0; margin:0; max-width:520px }
+    .social li { margin:8px 0 }
+    .social a {
+      display:flex; align-items:center; gap:10px;
+      text-decoration:none; font-weight:600;
+      padding:8px 12px;
+      border-radius:8px;
+      transition: all 0.3s ease;
+    }
+    .social svg { width:22px; height:22px; flex:0 0 22px }
+    .yt { color:#ff0000 }
+    .ig { color:#d6249f }
+    .tg { color:#2AABEE }
+    /* Hover effektlari */
+    .yt:hover {
+      background:#ff0000; color:white; transform: translateX(5px);
+      box-shadow:0 4px 10px rgba(255,0,0,0.4);
+    }
+    .ig:hover {
+      background:linear-gradient(45deg,#f58529,#d6249f,#285AEB);
+      color:white; transform: translateX(5px);
+      box-shadow:0 4px 10px rgba(214,36,159,0.4);
+    }
+    .tg:hover {
+      background:#2AABEE; color:white; transform: translateX(5px);
+      box-shadow:0 4px 10px rgba(42,171,238,0.4);
+    }
+  </style>
+
+  <ul class="social">
+    <li>
+      <a class="yt" href="https://www.youtube.com/channel/UCM18rvuXQJSFaCKznwVGgOg"
+         target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path fill="currentColor"
+            d="M23.5 6.2a3.1 3.1 0 0 0-2.2-2.2C19 3.5 12 3.5 12 3.5s-7 0-9.3.5A3.1 3.1 0 0 0 .5 6.2 32.7 32.7 0 0 0 0 12a32.7 32.7 0 0 0 .5 5.8 3.1 3.1 0 0 0 2.2 2.2C5 20.5 12 20.5 12 20.5s7 0 9.3-.5a3.1 3.1 0 0 0 2.2-2.2A32.7 32.7 0 0 0 24 12a32.7 32.7 0 0 0-.5-5.8zM9.8 15.3V8.7L15.8 12z"/>
+        </svg>
+        YouTube
+      </a>
+    </li>
+    <li>
+      <a class="ig" href="https://www.instagram.com/akbar.ovich1/"
+         target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path fill="currentColor"
+            d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2.1a2.9 2.9 0 1 0 0 5.8 2.9 2.9 0 0 0 0-5.8zM18.4 5.6a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/>
+        </svg>
+        Instagram
+      </a>
+    </li>
+    <li>
+      <a class="tg" href="https://t.me/AKBAR_OVICH1"
+         target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path fill="currentColor"
+            d="M22.99 3.2c.24-1.07-.8-1.98-1.83-1.6L2.2 8.9c-1.04.4-1.05 1.86-.02 2.28l4.8 1.9 1.9 6.02c.32 1 1.64 1.1 2.17.18l2.86-4.83 5.06 3.72c.9.66 2.18.17 2.44-.92L22.99 3.2zM8.27 12.86l8.73-5.5c.43-.27.86.3.52.63l-7.61 7.04-.43 3.97-1.21-6.14z"/>
+        </svg>
+        Telegram
+      </a>
+    </li>
+  </ul>
+
+  <p>Savollaringiz bo'lsa, bemalol murojaat qiling!</p>
+{% endblock %}

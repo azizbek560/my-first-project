@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% block title %}Home 🏠{% endblock %}</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f6f8;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    nav {
+      background: linear-gradient(90deg, #333, #444);
+      color: white;
+      padding: 12px 0;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      padding: 0;
+      margin: 0;
+    }
+
+    nav ul li {
+      margin: 0 18px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1rem;
+      padding: 6px 10px;
+      border-radius: 6px;
+      transition: background 0.3s ease, color 0.3s ease;
+    }
+
+    nav ul li a:hover {
+      background: white;
+      color: #333;
+    }
+
+    nav ul li.active a {
+      background: #ff9800;
+      color: white;
+    }
+
+    .container {
+      flex: 1;
+      padding: 25px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 12px 0;
+      font-size: 0.9rem;
+    }
+  </style>
+
+  {% block aza %}{% endblock %}
+</head>
+
+<body>
+
+  <nav>
+    <ul>
+      <li class="{% if request.resolver_match.url_name == 'home' %}active{% endif %}">🏠 <a href="{% url 'home' %}">Bosh sahifa</a></li>
+      <li class="{% if request.resolver_match.url_name == 'about' %}active{% endif %}">🧑‍💻 <a href="{% url 'about' %}">Biz haqimizda</a></li>
+      <li class="{% if request.resolver_match.url_name == 'contact' %}active{% endif %}">📞 <a href="{% url 'contact' %}">Aloqa</a></li>
+      <li class="{% if request.resolver_match.url_name == 'profile' %}active{% endif %}">👤 <a href="{% url 'profile' %}">Profil</a></li> 
+    </ul>
+  </nav>
+
+  <div class="container">
+    {% block content %}{% endblock %}
+  </div>
+
+  <footer>
+    &copy; 2025 Retseptlar Kitobi | Azizbek tomonidan ishlab chiqildi
+  </footer>
+
+  {% block a %}{% endblock %}
+</body>
+</html>

@@ -1,0 +1,70 @@
+{% extends 'main/base.html' %}
+
+{% block title %}Profil sahifasi 👤{% endblock %}
+
+{% block content %}
+
+<style>
+  .profile-container {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    text-align: center;
+  }
+  .profile-title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #333;
+  }
+  .profile-subtitle {
+    font-size: 1.05rem;
+    color: #555;
+    margin-bottom: 25px;
+  }
+  .profile-info {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: left;
+  }
+  .profile-info li {
+    background: #f9f9f9;
+    margin-bottom: 10px;
+    padding: 12px 15px;
+    border-radius: 10px;
+    font-size: 1rem;
+    color: #444;
+    display: flex;
+    align-items: center;
+    transition: all 0.3s ease;
+  }
+  .profile-info li:hover {
+    background: #f1f1f1;
+    transform: translateX(5px);
+  }
+  .profile-info strong {
+    min-width: 120px;
+    display: inline-block;
+    color: #222;
+  }
+</style>
+
+<div class="profile-container">
+  <h2 class="profile-title">👤 Foydalanuvchi profili</h2>
+  <p class="profile-subtitle">
+    Bu yerda siz o'zingiz haqingizdagi ma'lumotlarni ko'rishingiz mumkin.
+  </p>
+
+  <ul class="profile-info">
+    <li><strong>Ismi:</strong> Aliyev Azizbek</li>
+    <li><strong>Email:</strong> azizbekaliyev058@gmail.com</li>
+    <li><strong>Yashash joyi:</strong> Qarshi tumani, Yangi Hilol ko'chasi</li>
+    <li><strong>Qiziqishlari:</strong> Dasturlash, Musiqa tinglash, Sayr qilish, Ingliz tilini o'rganish</li>
+  </ul>
+</div>
+
+{% endblock %}
